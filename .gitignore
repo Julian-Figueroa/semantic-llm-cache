@@ -1,0 +1,16 @@
+.env
+chroma_db/
+data/docs/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+grafana-storage/
+node_modules
+data/eval_results_*.csv
